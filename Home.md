@@ -5,6 +5,8 @@ The Step Into provides a reference and demonstration implementation of the Clini
 
 The Step Into software is designed to be a exact implementation of the Logic Specification in Java. It is intended that it will use the CDC supplied Supporting Data and then be able to meet the expectations of the CDC supplied Test Cases. However the system was built to an earlier version of the CDSi logic and has not been kept up-to-date. 
 
+A demonstration of the current version in operation can be seen here: [http://florence.immregistries.org/step/step](http://florence.immregistries.org/step/step) 
+
 The next development steps are to:
 * Update to latest CDSi logic
 * Import latest CDS Supporting Data
