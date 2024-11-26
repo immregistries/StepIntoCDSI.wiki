@@ -4,4 +4,5 @@ In the XSD for antigen series, there are two references to `vaccineGroup` and `v
 
 Business Rule CALCDTLIVE-4 is referenced twice. Once in 7.5 to calculate Latest Conflict End Interval Date, and once at the end saying it is removed. Which is it? is it removed or used?
 
-'Previous Vaccine Dose Administered' is rewritten as 'Antigen Administered Record' in the code due to structure requirements.
+FORECASTDTCAN-1 has value 'Latest of all dates administered of any inadvertent administration being evaluated against a target
+dose that is part of a patient series that is the basis of the patient series forecast' which combined with 'Date administered of the most recent vaccine dose administered being evaluated against a target dose that is part of a patient series that is the basis of the patient series forecast' removes the need to check for inadvertent administration at all.
