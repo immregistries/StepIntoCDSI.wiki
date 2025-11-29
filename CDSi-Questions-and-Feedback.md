@@ -9,3 +9,5 @@ written logic such as in DateRule 'CALCDTINT-4' and  many others have unclear so
 interval.' Plus the minimum interval of what?
 
 in a similar issue, business rule CALCDTINT-1, used for calculating the patient reference dose date (PRDD), sets the PRDD to the most recent previous vaccine dose administered, and in the conditions it references 'The vaccine dose administered'. Is 'The vaccine dose administered' referencing the previous VDA that the PRDD will be set to, or is is referencing the current VDA the dataModel is looking at? unclear.
+
+CONDSKIP-1 has this statement: The vaccine type of the vaccine dose administered is one of the conditional skip vaccine types. But in the supporting data this field is often not valued. I think this should say: The vaccine type of the vaccine dose administered is one of the conditional skip vaccine types, if valued. 
